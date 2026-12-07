@@ -5,17 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#26191e">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <meta name="description" content="A slightly dramatic invitation, with a small detour through Arrakis.">
+  <meta name="description" content="A slightly dramatic hello, with a small detour through Arrakis.">
   <meta property="og:title" content="Avani, a small detour.">
-  <meta property="og:description" content="A slightly dramatic invitation. Press play.">
+  <meta property="og:description" content="A slightly dramatic way of saying hi. Press play.">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Avani, a small detour.">
-  <meta name="twitter:description" content="A slightly dramatic invitation. Press play.">
+  <meta name="twitter:description" content="A slightly dramatic way of saying hi. Press play.">
   <title>Avani, a small detour.</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=match1">
+  <script defer src="app.js?v=match1"></script>
 </head>
 <body data-stage="intro">
   <div class="scenery" aria-hidden="true">
@@ -98,65 +98,49 @@
 
   <header class="site-header">
     <span class="tiny-title"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="8.3"/><ellipse cx="14" cy="14" rx="14" ry="3.4" transform="rotate(-28 14 14)"/></svg><span>a small detour</span></span>
-    <button class="sound-button" id="soundToggle" type="button" aria-pressed="false" aria-label="Turn on ambient sound">
+    <button class="sound-button" id="soundToggle" type="button" aria-pressed="false" aria-label="Turn on music">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M10 5 5 9H2v6h3l5 4V5Z"/><path class="sound-off-icon" d="m16 9 6 6m0-6-6 6"/><path class="sound-on-icon" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg>
-      <span id="soundLabel">Sound off</span>
+      <span id="soundLabel">Music off</span>
     </button>
   </header>
 
   <main>
     <section class="panel intro-panel" id="intro" aria-labelledby="introTitle">
       <div class="intro-copy">
-        <p class="eyebrow">a slightly dramatic invitation</p>
+        <p class="eyebrow">a slightly dramatic hello</p>
         <h1 id="introTitle"><span class="avani">Avani,</span><span>I was going to run</span><span>through the rain.</span></h1>
         <p class="intro-note">Then I remembered we both like <em>Dune.</em></p>
-        <button type="button" class="primary-button cue-button" id="cueGesture"><svg aria-hidden="true" viewBox="0 0 18 18" fill="currentColor"><path d="M5 3.5a.7.7 0 0 1 1.1-.58l8 5a1.25 1.25 0 0 1 0 2.16l-8 5A.7.7 0 0 1 5 14.5Z"/></svg>Cue the grand gesture</button>
+        <button type="button" class="primary-button cue-button" id="cueGesture" aria-describedby="cueHint"><svg aria-hidden="true" viewBox="0 0 18 18" fill="currentColor"><path d="M5 3.5a.7.7 0 0 1 1.1-.58l8 5a1.25 1.25 0 0 1 0 2.16l-8 5A.7.7 0 0 1 5 14.5Z"/></svg>Cue the grand gesture</button>
+        <p class="cue-hint" id="cueHint">A little music, too.</p>
       </div>
       <div class="scene-caption"><span class="caption-line"></span><p>somewhere with very little rain</p></div>
       <p class="intro-signature">from Abhishek</p>
     </section>
 
-    <section class="panel plans-panel" id="plans" aria-labelledby="plansTitle" hidden>
+    <section class="panel plans-panel match-panel" id="plans" aria-labelledby="plansTitle" hidden>
       <div class="reveal-copy">
-        <p class="eyebrow">slight detour. same question.</p>
+        <p class="eyebrow">a very long way of saying hi</p>
         <h2 id="plansTitle" tabindex="-1">So I brought a boombox<br>to <em>Arrakis.</em></h2>
         <div class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
       </div>
-      <div class="date-area">
-        <div class="question-heading"><h3>Can I take you on a date?</h3><p>I’ve got a few ideas.</p></div>
-        <div class="date-options">
-          <button type="button" class="date-card beach-card" data-date="sunset">
-            <span class="card-art" aria-hidden="true"><svg viewBox="0 0 360 150" fill="none"><defs><linearGradient id="beach-sky" x2="0" y2="1"><stop stop-color="#b36955"/><stop offset="1" stop-color="#efb881"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#776f68"/><stop offset="1" stop-color="#353f49"/></linearGradient></defs><path fill="url(#beach-sky)" d="M0 0h360v150H0z"/><circle cx="231" cy="67" r="28" fill="#fce0a2"/><path fill="url(#sea)" d="M0 91h360v59H0z"/><path d="M205 99h48m-56 8h62m-70 10h76m-245 8h94m180 13h54M2 103h87" stroke="#efd3a6" opacity=".4" stroke-linecap="round"/><path d="M0 142c87-34 156 9 248 5l112-8v11H0" fill="#c59b7c"/><path d="m37 48 5-3 5 3m14 8 4-3 4 3" stroke="#895e54" stroke-width="1.5"/></svg></span>
-            <span class="card-body"><span class="card-kicker">salt water & golden hour</span><span class="card-title">Chase the sunset</span><span class="card-description">A beach swim before the light disappears, then snacks and nowhere to rush.</span><span class="card-choose">Sunset sounds good <span class="choice-circle" aria-hidden="true">+</span></span></span>
-          </button>
-          <button type="button" class="date-card cinema-card" data-date="film">
-            <span class="card-art" aria-hidden="true"><svg viewBox="0 0 360 150" fill="none"><defs><radialGradient id="screen-glow"><stop stop-color="#f3d4a0" stop-opacity=".2"/><stop offset="1" stop-color="#f3d4a0" stop-opacity="0"/></radialGradient></defs><path fill="#312731" d="M0 0h360v150H0z"/><ellipse cx="180" cy="70" rx="170" ry="90" fill="url(#screen-glow)"/><path d="M92 24h176v87H92z" fill="#ecc896"/><path d="M98 30h164v75H98z" fill="#dab98d"/><path d="m161 48 39 20-39 21Z" fill="#8b655d"/><path d="M85 19h190m-190 96h190" stroke="#a78272" stroke-width="2"/><g fill="#5b3c48"><path d="M28 129a13 13 0 0 1 26 0v21H28Zm42 0a13 13 0 0 1 26 0v21H70Zm42 0a13 13 0 0 1 26 0v21h-26Zm42 0a13 13 0 0 1 26 0v21h-26Zm42 0a13 13 0 0 1 26 0v21h-26Zm42 0a13 13 0 0 1 26 0v21h-26Zm42 0a13 13 0 0 1 26 0v21h-26Zm42 0a13 13 0 0 1 26 0v21h-26Z"/></g><path d="M15 10v104M345 10v104" stroke="#c39874" opacity=".25" stroke-width="4"/></svg></span>
-            <span class="card-body"><span class="card-kicker">the last show of the night</span><span class="card-title">Catch the late show</span><span class="card-description">A late film, an unreasonable amount of popcorn, and a walk to argue about the ending.</span><span class="card-choose">Save me a seat <span class="choice-circle" aria-hidden="true">+</span></span></span>
-          </button>
-          <button type="button" class="date-card arcade-card" data-date="arcade">
-            <span class="card-art" aria-hidden="true"><svg viewBox="0 0 360 150" fill="none"><path fill="#3b2d3b" d="M0 0h360v150H0z"/><circle cx="180" cy="74" r="69" fill="#8d5a64" opacity=".15"/><path d="M137 17h86l9 20-10 52 14 18v43H124v-43l14-18-10-52Z" fill="#82616a"/><path d="M142 23h76v13h-76z" fill="#e0ba91"/><path d="M141 44h78l-6 44h-66Z" fill="#292730"/><path d="m153 56 4 4-4 4m7-4h9m20 12h13m-7-6v12" stroke="#cbb185" stroke-width="2" stroke-linecap="round"/><path d="m138 94 84 0 9 14H129Z" fill="#b58a7d"/><path d="M154 101v-7" stroke="#3b2934" stroke-width="2.4"/><circle cx="154" cy="93" r="3.5" fill="#e7bf98"/><circle cx="203" cy="101" r="2.7" fill="#3b2934"/><circle cx="213" cy="101" r="2.7" fill="#e5bc93"/><path d="M170 127h20" stroke="#3b2934" stroke-width="3"/><path d="m72 54 3-6 3 6 6 3-6 3-3 6-3-6-6-3Z" fill="#deb88d" opacity=".65"/><path d="m280 89 2-4 2 4 4 2-4 2-2 4-2-4-4-2Z" fill="#deb88d" opacity=".7"/></svg></span>
-            <span class="card-body"><span class="card-kicker">a little friendly competition</span><span class="card-title">Take a side quest</span><span class="card-description">An arcade, a friendly competition that gets slightly too competitive, then dessert.</span><span class="card-choose">You’re going down <span class="choice-circle" aria-hidden="true">+</span></span></span>
-          </button>
-        </div>
-        <button type="button" class="custom-plan" data-date="custom">Or tell me your idea. <span>I’ll sort the details.</span></button>
-        <p class="little-note">The sandworm can sit this one out.</p>
+      <div class="match-area">
+        <p class="match-note">I’m curious about you.<br>And yes, I’d like to hear your Dune opinions.</p>
+        <h3>So… worth a match?</h3>
+        <button type="button" class="primary-button" id="matchAttention">Okay, you have my attention</button>
+        <p class="match-footnote">The sandworm was just my ride here.</p>
       </div>
     </section>
 
     <section class="panel reply-panel" id="reply" aria-labelledby="replyTitle" hidden>
-      <div class="reply-sheet">
+      <div class="reply-sheet match-reply">
         <div class="reply-illustration" aria-hidden="true"><svg viewBox="0 0 90 70" fill="none"><path d="M9 57c21-20 48-23 72 0" stroke="#d7a378" stroke-width="1.5"/><path d="M17 57c21-10 36-12 57 0" stroke="#d7a378" stroke-width="1.5" opacity=".4"/><circle cx="45" cy="26" r="14" fill="#ecc08a"/><path d="m22 19-5-3m52 3 5-3M45 5V1m-24 35h-6m54 0h6" stroke="#d7a378" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-        <p class="eyebrow" id="replyEyebrow">a very good choice</p>
-        <h2 id="replyTitle" tabindex="-1">Okay. Sunset,<br>sea, and you.</h2>
-        <p class="reply-instruction">Tell me when you’re free on Hinge.<br>I’ll take it from there.</p>
-        <div class="message-box"><label for="replyText">Your reply, if you need one</label><textarea id="replyText" readonly rows="2" spellcheck="false">Sunset swim sounds good. When are we going?</textarea></div>
-        <button class="primary-button copy-button" id="copyReply" type="button"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="7" y="6" width="9" height="11" rx="2"/><path d="M12 6V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></svg><span>Copy my reply</span></button>
-        <p class="copy-status" id="copyStatus" role="status" aria-live="polite">Then paste it into our Hinge chat.</p>
-        <button type="button" class="text-button" id="backToPlans">Pick a different plan</button>
+        <h2 id="replyTitle" tabindex="-1">I was hoping<br>you’d say that.</h2>
+        <p class="reply-instruction"><strong>Come say hi on Hinge.</strong><br>We have some very important<br>Dune opinions to compare.</p>
         <p class="signature">Abhishek</p>
+        <button type="button" class="text-button" id="replayGesture">One more boombox moment</button>
       </div>
     </section>
   </main>
-  <noscript><div class="noscript-note"><p>Avani, can I take you on a date? A sunset swim, a late film, or an arcade and dessert. Tell me your pick on Hinge and I’ll sort the details.</p><p>From Abhishek</p></div></noscript>
+  <noscript><div class="noscript-note"><p>Avani, I was going to run through the rain. Then I remembered we both like Dune. So I brought a boombox to Arrakis.</p><p>I’m curious about you. So… worth a match? Come say hi on Hinge.</p><p>From Abhishek</p></div></noscript>
 </body>
 </html>
