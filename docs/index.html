@@ -14,8 +14,8 @@
   <meta name="twitter:description" content="A slightly dramatic way of saying hi. Press play.">
   <title>Avani, a small detour.</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=match1">
-  <script defer src="app.js?v=match1"></script>
+  <link rel="stylesheet" href="styles.css?v=piano3">
+  <script defer src="app.js?v=piano3"></script>
 </head>
 <body data-stage="intro">
   <div class="scenery" aria-hidden="true">
@@ -98,11 +98,18 @@
 
   <header class="site-header">
     <span class="tiny-title"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="8.3"/><ellipse cx="14" cy="14" rx="14" ry="3.4" transform="rotate(-28 14 14)"/></svg><span>a small detour</span></span>
-    <button class="sound-button" id="soundToggle" type="button" aria-pressed="false" aria-label="Turn on music">
+    <button class="sound-button" id="soundToggle" type="button" aria-pressed="false" aria-label="Play music">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M10 5 5 9H2v6h3l5 4V5Z"/><path class="sound-off-icon" d="m16 9 6 6m0-6-6 6"/><path class="sound-on-icon" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg>
-      <span id="soundLabel">Music off</span>
+      <span id="soundLabel">Play music</span>
     </button>
   </header>
+  <div class="music-player-bar">
+    <audio id="romanticTrack" controls preload="metadata" loop playsinline aria-label="Clair de lune piano music">
+      <source src="assets/clair-de-lune-v3.mp3" type="audio/mpeg">
+      <a href="assets/clair-de-lune-v3.mp3">Play the piano track</a>
+    </audio>
+    <p id="musicStatus" class="music-notice" role="status" aria-live="polite" hidden></p>
+  </div>
 
   <main>
     <section class="panel intro-panel" id="intro" aria-labelledby="introTitle">
@@ -110,7 +117,7 @@
         <p class="eyebrow">a slightly dramatic hello</p>
         <h1 id="introTitle"><span class="avani">Avani,</span><span>I was going to run</span><span>through the rain.</span></h1>
         <p class="intro-note">Then I remembered we both like <em>Dune.</em></p>
-        <button type="button" class="primary-button cue-button" id="cueGesture" aria-describedby="cueHint"><svg aria-hidden="true" viewBox="0 0 18 18" fill="currentColor"><path d="M5 3.5a.7.7 0 0 1 1.1-.58l8 5a1.25 1.25 0 0 1 0 2.16l-8 5A.7.7 0 0 1 5 14.5Z"/></svg>Cue the grand gesture</button>
+        <button type="button" class="primary-button cue-button" id="cueGesture" aria-describedby="cueHint"><svg aria-hidden="true" viewBox="0 0 18 18" fill="currentColor"><path d="M5 3.5a.7.7 0 0 1 1.1-.58l8 5a1.25 1.25 0 0 1 0 2.16l-8 5A.7.7 0 0 1 5 14.5Z"/></svg>Play the grand gesture</button>
         <p class="cue-hint" id="cueHint">A little music, too.</p>
       </div>
       <div class="scene-caption"><span class="caption-line"></span><p>somewhere with very little rain</p></div>
@@ -141,6 +148,14 @@
       </div>
     </section>
   </main>
+  <footer class="music-credit">
+    <details>
+      <summary>Music: Clair de lune</summary>
+      <p>Claude Debussy, performed by Laurens Goedhart.<br>
+      <a href="https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg" target="_blank" rel="noopener noreferrer">Source recording</a> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a>.<br>
+      Excerpt trimmed, normalized and faded.</p>
+    </details>
+  </footer>
   <noscript><div class="noscript-note"><p>Avani, I was going to run through the rain. Then I remembered we both like Dune. So I brought a boombox to Arrakis.</p><p>I’m curious about you. So… worth a match? Come say hi on Hinge.</p><p>From Abhishek</p></div></noscript>
 </body>
 </html>
